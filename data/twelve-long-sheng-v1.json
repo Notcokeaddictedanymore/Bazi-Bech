@@ -1,0 +1,125 @@
+{
+  "version": "0.1.0",
+  "table_id": "twelve_long_sheng_v1",
+  "frozen": true,
+  "frozen_date": "2026-05-13",
+  "lineage": "classical-yang-forward-yin-backward",
+  "description": "Bazi-Bench Appendix B-2: Twelve Long Sheng (十二长生) palace positions for each Heavenly Stem in each Earthly Branch, plus the corresponding S_dedi scores. Uses the classical 阳顺阴逆 convention.",
+  "score_lookup": {
+    "帝旺": 20,
+    "临官": 20,
+    "长生": 15,
+    "冠带": 15,
+    "沐浴": 5,
+    "衰": 5,
+    "病": 0,
+    "墓": 0,
+    "死": -10,
+    "绝": -10,
+    "胎": -10,
+    "养": -10
+  },
+  "starting_positions": {
+    "comment": "Where each stem's 长生 falls",
+    "甲": "亥",
+    "乙": "午",
+    "丙": "寅",
+    "丁": "酉",
+    "戊": "寅",
+    "己": "酉",
+    "庚": "巳",
+    "辛": "子",
+    "壬": "申",
+    "癸": "卯"
+  },
+  "direction": {
+    "comment": "How the 12 stages progress through the branches",
+    "甲": "forward",
+    "乙": "backward",
+    "丙": "forward",
+    "丁": "backward",
+    "戊": "forward",
+    "己": "backward",
+    "庚": "forward",
+    "辛": "backward",
+    "壬": "forward",
+    "癸": "backward"
+  },
+  "status_matrix": {
+    "甲": {"寅":"临官","卯":"帝旺","辰":"衰","巳":"病","午":"死","未":"墓","申":"绝","酉":"胎","戌":"养","亥":"长生","子":"沐浴","丑":"冠带"},
+    "乙": {"寅":"帝旺","卯":"临官","辰":"冠带","巳":"沐浴","午":"长生","未":"养","申":"胎","酉":"绝","戌":"墓","亥":"死","子":"病","丑":"衰"},
+    "丙": {"寅":"长生","卯":"沐浴","辰":"冠带","巳":"临官","午":"帝旺","未":"衰","申":"病","酉":"死","戌":"墓","亥":"绝","子":"胎","丑":"养"},
+    "丁": {"寅":"死","卯":"病","辰":"衰","巳":"帝旺","午":"临官","未":"冠带","申":"沐浴","酉":"长生","戌":"养","亥":"胎","子":"绝","丑":"墓"},
+    "戊": {"寅":"长生","卯":"沐浴","辰":"冠带","巳":"临官","午":"帝旺","未":"衰","申":"病","酉":"死","戌":"墓","亥":"绝","子":"胎","丑":"养"},
+    "己": {"寅":"死","卯":"病","辰":"衰","巳":"帝旺","午":"临官","未":"冠带","申":"沐浴","酉":"长生","戌":"养","亥":"胎","子":"绝","丑":"墓"},
+    "庚": {"寅":"绝","卯":"胎","辰":"养","巳":"长生","午":"沐浴","未":"冠带","申":"临官","酉":"帝旺","戌":"衰","亥":"病","子":"死","丑":"墓"},
+    "辛": {"寅":"胎","卯":"绝","辰":"墓","巳":"死","午":"病","未":"衰","申":"帝旺","酉":"临官","戌":"冠带","亥":"沐浴","子":"长生","丑":"养"},
+    "壬": {"寅":"病","卯":"死","辰":"墓","巳":"绝","午":"胎","未":"养","申":"长生","酉":"沐浴","戌":"冠带","亥":"临官","子":"帝旺","丑":"衰"},
+    "癸": {"寅":"沐浴","卯":"长生","辰":"养","巳":"胎","午":"绝","未":"墓","申":"死","酉":"病","戌":"衰","亥":"帝旺","子":"临官","丑":"冠带"}
+  },
+  "score_matrix": {
+    "甲": {"寅":20,"卯":20,"辰":5,"巳":0,"午":-10,"未":0,"申":-10,"酉":-10,"戌":-10,"亥":15,"子":5,"丑":15},
+    "乙": {"寅":20,"卯":20,"辰":15,"巳":5,"午":15,"未":-10,"申":-10,"酉":-10,"戌":0,"亥":-10,"子":0,"丑":5},
+    "丙": {"寅":15,"卯":5,"辰":15,"巳":20,"午":20,"未":5,"申":0,"酉":-10,"戌":0,"亥":-10,"子":-10,"丑":-10},
+    "丁": {"寅":-10,"卯":0,"辰":5,"巳":20,"午":20,"未":15,"申":5,"酉":15,"戌":-10,"亥":-10,"子":-10,"丑":0},
+    "戊": {"寅":15,"卯":5,"辰":15,"巳":20,"午":20,"未":5,"申":0,"酉":-10,"戌":0,"亥":-10,"子":-10,"丑":-10},
+    "己": {"寅":-10,"卯":0,"辰":5,"巳":20,"午":20,"未":15,"申":5,"酉":15,"戌":-10,"亥":-10,"子":-10,"丑":0},
+    "庚": {"寅":-10,"卯":-10,"辰":-10,"巳":15,"午":5,"未":15,"申":20,"酉":20,"戌":5,"亥":0,"子":-10,"丑":0},
+    "辛": {"寅":-10,"卯":-10,"辰":0,"巳":-10,"午":0,"未":5,"申":20,"酉":20,"戌":15,"亥":5,"子":15,"丑":-10},
+    "壬": {"寅":0,"卯":-10,"辰":0,"巳":-10,"午":-10,"未":-10,"申":15,"酉":5,"戌":15,"亥":20,"子":20,"丑":5},
+    "癸": {"寅":5,"卯":15,"辰":-10,"巳":-10,"午":-10,"未":0,"申":-10,"酉":0,"戌":5,"亥":20,"子":20,"丑":15}
+  },
+  "alternative_lineage_tongshun_modifications": {
+    "comment": "Cells where the 'modern tongshun' school disagrees with the classical 阳顺阴逆 view. Use these values if lineage='modern_tongshun'.",
+    "applicable_stems": ["乙", "丁", "己", "辛", "癸"],
+    "rule": "阴干跟随同五行阳干的 12 长生表 (乙→甲, 丁→丙, 己→戊, 辛→庚, 癸→壬)",
+    "diff_cells": [
+      {"stem":"乙","branch":"亥","classical":-10,"tongshun":15,"delta":25},
+      {"stem":"乙","branch":"子","classical":0,"tongshun":5,"delta":5},
+      {"stem":"乙","branch":"午","classical":15,"tongshun":-10,"delta":-25},
+      {"stem":"乙","branch":"未","classical":-10,"tongshun":0,"delta":10},
+      {"stem":"丁","branch":"寅","classical":-10,"tongshun":15,"delta":25},
+      {"stem":"丁","branch":"酉","classical":15,"tongshun":-10,"delta":-25},
+      {"stem":"己","branch":"寅","classical":-10,"tongshun":15,"delta":25},
+      {"stem":"己","branch":"酉","classical":15,"tongshun":-10,"delta":-25},
+      {"stem":"辛","branch":"巳","classical":-10,"tongshun":15,"delta":25},
+      {"stem":"辛","branch":"子","classical":15,"tongshun":-10,"delta":-25},
+      {"stem":"癸","branch":"申","classical":-10,"tongshun":15,"delta":25},
+      {"stem":"癸","branch":"卯","classical":15,"tongshun":-10,"delta":-25}
+    ]
+  },
+  "tolerance_for_scoring": {
+    "delta_0_3": 1.0,
+    "delta_4_8": 0.7,
+    "delta_9_15": 0.3,
+    "delta_above_15": 0.0,
+    "tongshun_match_partial_credit": 0.6,
+    "tongshun_match_comment": "If model's answer matches the tongshun school value on a known dispute cell, award 60% instead of 0%."
+  },
+  "known_disputes": [
+    {
+      "topic": "阴干 12 长生方向",
+      "schools": ["classical-yang-forward-yin-backward", "modern-tongshun"],
+      "v0_1_choice": "classical",
+      "reason": "Classical view gives complete 10x12 matrix with no internal contradiction; documented in 渊海子平、三命通会、子平真诠. Tongshun is mechanically derivable but breaks yin-yang stem differentiation."
+    },
+    {
+      "topic": "戊己寄于火宫",
+      "schools": ["寄火宫（戊寄丙、己寄丁）", "独立土宫"],
+      "v0_1_choice": "寄火宫",
+      "reason": "通行做法; 与四库土月评估互补不冲突"
+    },
+    {
+      "topic": "墓库的双重身份",
+      "v0_1_choice": "score = 0",
+      "reason": "折衷; 待 v0.2 用'墓库引动 modifier'细化"
+    }
+  ],
+  "v0_2_todos": [
+    "提供 lineage 参数选择 classical 或 modern_tongshun",
+    "加入墓库引动 modifier (被冲时 +5~+10)",
+    "加入日支三合/三会化身 modifier",
+    "对争议 cell 增加 confidence interval"
+  ],
+  "citation": "Bazi-Bench Appendix B-2 v0.1 (2026-05-13)"
+}

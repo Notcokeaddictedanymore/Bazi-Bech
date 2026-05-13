@@ -1,0 +1,80 @@
+{
+  "version": "0.1.0",
+  "table_id": "hidden_stems_v1",
+  "frozen": true,
+  "frozen_date": "2026-05-13",
+  "deterministic": true,
+  "school_disputes": "minimal (only on 午 residual qi and 分日 day-count)",
+  "description": "Bazi-Bench Appendix B-4: Hidden stems within each of the 12 earthly branches. Used by §7.1.3 (deshi), §7.3 (chong-he), §7.4 (pattern).",
+  "hidden_stems_matrix": {
+    "子": {"main_qi":"癸","middle_qi":null,"residual_qi":null,"branch_yin_yang":"阳","branch_element":"水"},
+    "丑": {"main_qi":"己","middle_qi":"癸","residual_qi":"辛","branch_yin_yang":"阴","branch_element":"土"},
+    "寅": {"main_qi":"甲","middle_qi":"丙","residual_qi":"戊","branch_yin_yang":"阳","branch_element":"木"},
+    "卯": {"main_qi":"乙","middle_qi":null,"residual_qi":null,"branch_yin_yang":"阴","branch_element":"木"},
+    "辰": {"main_qi":"戊","middle_qi":"乙","residual_qi":"癸","branch_yin_yang":"阳","branch_element":"土"},
+    "巳": {"main_qi":"丙","middle_qi":"庚","residual_qi":"戊","branch_yin_yang":"阴","branch_element":"火"},
+    "午": {"main_qi":"丁","middle_qi":"己","residual_qi":null,"branch_yin_yang":"阳","branch_element":"火"},
+    "未": {"main_qi":"己","middle_qi":"丁","residual_qi":"乙","branch_yin_yang":"阴","branch_element":"土"},
+    "申": {"main_qi":"庚","middle_qi":"壬","residual_qi":"戊","branch_yin_yang":"阳","branch_element":"金"},
+    "酉": {"main_qi":"辛","middle_qi":null,"residual_qi":null,"branch_yin_yang":"阴","branch_element":"金"},
+    "戌": {"main_qi":"戊","middle_qi":"辛","residual_qi":"丁","branch_yin_yang":"阳","branch_element":"土"},
+    "亥": {"main_qi":"壬","middle_qi":"甲","residual_qi":null,"branch_yin_yang":"阴","branch_element":"水"}
+  },
+  "day_distribution_simplified": {
+    "子": {"癸": 30},
+    "丑": {"癸": 9, "辛": 3, "己": 18},
+    "寅": {"戊": 7, "丙": 7, "甲": 16},
+    "卯": {"乙": 30},
+    "辰": {"乙": 9, "癸": 3, "戊": 18},
+    "巳": {"戊": 7, "庚": 7, "丙": 16},
+    "午": {"己": 10, "丁": 20},
+    "未": {"丁": 9, "乙": 3, "己": 18},
+    "申": {"戊": 7, "壬": 7, "庚": 16},
+    "酉": {"辛": 30},
+    "戌": {"辛": 9, "丁": 3, "戊": 18},
+    "亥": {"甲": 7, "壬": 23}
+  },
+  "structural_categories": {
+    "四正气_pure_main_only": ["子", "卯", "午", "酉"],
+    "四生地_three_qi": ["寅", "巳", "申", "亥"],
+    "四库_three_qi": ["辰", "戌", "丑", "未"]
+  },
+  "tomb_storage_map": {
+    "comment": "Which branch is the tomb (墓库) for each five-element family",
+    "木": "未",
+    "火": "戌",
+    "金": "丑",
+    "水": "辰",
+    "土": ["辰","戌","丑","未"]
+  },
+  "branch_element_mapping": {
+    "comment": "Native element of each branch (used for season/positional determinations)",
+    "寅": "木", "卯": "木",
+    "巳": "火", "午": "火",
+    "申": "金", "酉": "金",
+    "亥": "水", "子": "水",
+    "辰": "土", "戌": "土", "丑": "土", "未": "土"
+  },
+  "tolerance_for_scoring": {
+    "identity_match": {
+      "exact": 1.0,
+      "wrong": 0.0,
+      "note": "藏干 identity 完全确定，无部分分"
+    },
+    "aggregated_deshi_via_B4": {
+      "delta_0_2": 1.0,
+      "delta_3_5": 0.5,
+      "delta_above_5": 0.0
+    }
+  },
+  "v0_2_todos": [
+    "Day-based weighting (output current dominant qi based on birth day)",
+    "Tomb-opening modifier when storage branches are 冲'd",
+    "Hidden stem decay after successful 三合/三会",
+    "True/false main qi distinction by season"
+  ],
+  "v01_to_v011_patches_needed_in_main_spec": [
+    "§8.2 step 9: re-compute S_deshi using full B-4 application (including middle/residual qi). New value: +12 instead of +8. New S total: 32 instead of 28. Label remains '弱偏中和' / 'weak-tending-balanced'."
+  ],
+  "citation": "Bazi-Bench Appendix B-4 v0.1 (2026-05-13)"
+}
